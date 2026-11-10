@@ -1,0 +1,74 @@
+* {
+  background-color: rgb(255, 255, 197);
+}
+
+.boxes {
+  border-radius: 20px;
+  border-style: dashed;
+  display: flex;
+  flex-direction: row;
+  font-family: "Courier New", Courier, monospace;
+  gap: 100px;
+  font-size: 30px;
+  border: 0;
+  height: 10x;
+  padding: 20px;
+  border-radius: 5px;
+  justify-content: center;
+}
+.box1 {
+  background-color: rgb(253, 46, 46);
+  color: white;
+  font-size: 30px;
+  border: 0;
+  height: 10x;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: grab;
+  box-shadow: 5px 5px  rgb(0,0,0);
+}
+
+.box1:hover {
+  background-color: #f57676;
+  transform: scale(1.05);
+}
+
+.box2 {
+  background-color: rgb(107, 106, 106);
+  color: white;
+  font-size: 30px;
+  border: 0;
+  height: 10x;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: grab;
+  box-shadow: 5px 5px  rgb(0,0,0);
+}
+.box2:hover {
+  background-color: rgb(159, 155, 146);
+  transform: scale(1.05);
+}
+
+.box3 {
+  background-color: #712475;
+  color: white;
+  font-size: 30px;
+  border: 0;
+  height: 10x;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: grab;
+  
+  box-shadow: 5px 5px  rgb(0,0,0);
+  
+}
+.box3:hover {
+  background-color: rgb(138, 95, 131);
+  transform: scale(1.05);
+}
+
+h1 {
+  background-color: rgb(163, 183, 197);
+  font-size: 50px;
+}
+
