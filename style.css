@@ -3,6 +3,7 @@
 }
 
 .boxes {
+  color: white;
   border-radius: 20px;
   border-style: dashed;
   display: flex;
@@ -18,14 +19,6 @@
 }
 .box1 {
   background-color: rgb(253, 46, 46);
-  color: white;
-  font-size: 30px;
-  border: 0;
-  height: 10x;
-  padding: 15px;
-  border-radius: 5px;
-  cursor: grab;
-  box-shadow: 5px 5px  rgb(0,0,0);
 }
 
 .box1:hover {
@@ -35,14 +28,12 @@
 
 .box2 {
   background-color: rgb(107, 106, 106);
-  color: white;
   font-size: 30px;
   border: 0;
   height: 10x;
   padding: 15px;
   border-radius: 5px;
   cursor: grab;
-  box-shadow: 5px 5px  rgb(0,0,0);
 }
 .box2:hover {
   background-color: rgb(159, 155, 146);
@@ -51,16 +42,12 @@
 
 .box3 {
   background-color: #712475;
-  color: white;
   font-size: 30px;
   border: 0;
   height: 10x;
   padding: 15px;
   border-radius: 5px;
   cursor: grab;
-  
-  box-shadow: 5px 5px  rgb(0,0,0);
-  
 }
 .box3:hover {
   background-color: rgb(138, 95, 131);
@@ -71,4 +58,15 @@ h1 {
   background-color: rgb(163, 183, 197);
   font-size: 50px;
 }
-
+.box1,
+.box2,
+.box3 {
+  color: white;
+  box-shadow: 5px 5px rgb(0, 0, 0);
+  font-size: 30px;
+  border: 0;
+  height: 10x;
+  padding: 15px;
+  border-radius: 5px;
+  cursor: grab;
+}
