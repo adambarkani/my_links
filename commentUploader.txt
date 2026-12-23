@@ -1,0 +1,14 @@
+git add filename.ext
+git commit -m "Add your-file.txt"
+git push origin main
+
+
+or if not yet worked before
+
+
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com
+git push -u origin main
+
