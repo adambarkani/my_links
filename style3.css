@@ -1,0 +1,239 @@
+* {
+  font-family: "Andika", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.profilecard {
+  background: #fff;
+  max-width: 370px;
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.profilecard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.12);
+}
+
+.profilecard .text-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+}
+
+.image {
+  position: relative;
+  height: 156px;
+  width: 156px;
+  border-radius: 50%;
+  background-color: #d3d3d3;
+  padding: 3px;
+  margin-bottom: 14px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.image:hover,
+.image:focus-visible,
+.image.is-playing {
+  background-color: #2f2f2f;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+}
+
+.image:focus-visible {
+  outline: 2px solid #2f2f2f;
+  outline-offset: 3px;
+}
+
+.image .profile-img,
+.image .profile-gif {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  transition: opacity 0.3s ease;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+.image .profile-gif {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.image:hover .profile-img,
+.image:focus-visible .profile-img,
+.image.is-playing .profile-img {
+  opacity: 0;
+}
+
+.image:hover .profile-gif,
+.image:focus-visible .profile-gif,
+.image.is-playing .profile-gif {
+  opacity: 1;
+}
+
+.text-data .name {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1f1f1f;
+  line-height: 1.25;
+}
+
+.text-data .job {
+  font-size: 14px;
+  font-weight: 400;
+  color: #666;
+  margin-top: 2px;
+}
+
+.profilecard .media-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px 0 18px;
+}
+
+.media-buttons .link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  background-color: #d3d3d3;
+  font-size: 17px;
+  height: 36px;
+  width: 36px;
+  border-radius: 50%;
+  color: #fff;
+  transition: transform 0.2s ease, background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.media-buttons .link:hover,
+.media-buttons .link:focus-visible {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+}
+
+.media-buttons .link-instagram:hover,
+.media-buttons .link-instagram:focus-visible {
+  background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af);
+}
+
+.media-buttons .link-github:hover,
+.media-buttons .link-github:focus-visible {
+  background-color: #24292e;
+}
+
+.media-buttons .link-linkedin:hover,
+.media-buttons .link-linkedin:focus-visible {
+  background-color: #0a66c2;
+}
+
+.media-buttons .link-youtube:hover,
+.media-buttons .link-youtube:focus-visible {
+  background-color: #e62117;
+}
+
+.profilecard .buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.buttons .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 104px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.18s ease, background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.buttons .btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.buttons .btn:active {
+  transform: translateY(0);
+}
+
+.buttons .btn:focus-visible {
+  outline: 2px solid #2f2f2f;
+  outline-offset: 2px;
+}
+
+.buttons .btn-primary {
+  background-color: #222;
+  color: #fff;
+}
+
+.buttons .btn-primary:hover {
+  background-color: #3a3a3a;
+}
+
+.buttons .btn-secondary {
+  background-color: #e2e2e2;
+  color: #222;
+}
+
+.buttons .btn-secondary:hover {
+  background-color: #d3d3d3;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profilecard,
+  .image,
+  .image .profile-img,
+  .image .profile-gif,
+  .media-buttons .link,
+  .buttons .btn {
+    transition: none;
+  }
+
+  .image:hover .profile-img,
+  .image:focus-visible .profile-img,
+  .image.is-playing .profile-img {
+    opacity: 1;
+  }
+
+  .image:hover .profile-gif,
+  .image:focus-visible .profile-gif,
+  .image.is-playing .profile-gif {
+    opacity: 0;
+  }
+}
