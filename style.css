@@ -2,7 +2,7 @@
   background-color: rgb(255, 255, 197);
 }
 
-.boxes {
+div {
   color: white;
   border-radius: 20px;
   border-style: dashed;
@@ -55,9 +55,13 @@
 }
 
 h1 {
-  background-color: rgb(163, 183, 197);
+  background-color: #88e7ff;
   font-size: 50px;
 }
+h1:hover {
+  transform: scale(1.02);
+}
+
 .box1,
 .box2,
 .box3 {
@@ -69,4 +73,10 @@ h1 {
   padding: 15px;
   border-radius: 5px;
   cursor: grab;
+}
+
+@media screen and (max-width: 600pxs) {
+  * {
+    background-color: aliceblue;
+  }
 }

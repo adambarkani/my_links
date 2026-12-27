@@ -1,0 +1,113 @@
+* {
+  font-family: Andika;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #f4f4f4;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+.profilecard {
+  background: #fff;
+  max-width: 370px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profilecard .text-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.image {
+  position: relative;
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-color: #d3d3d3;
+  padding: 3px;
+  margin-bottom: 9px;
+}
+
+.image .profile-img {
+  height: 100%;
+  width: 100%;
+  border-radius: 50%;
+}
+.image .profile-img,
+.image .profile-gif {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  border-radius: 50%;
+  object-fit: cover;
+  transition: opacity 0.3s ease;
+  
+}
+
+.image .profile-gif {
+  opacity: 0;
+}
+
+.image:hover .profile-img {
+  opacity: 0;
+}
+
+.image:hover .profile-gif {
+  opacity: 1;
+}
+
+.text-data .name {
+  font-size: 22px;
+  font-weight: 500;
+}
+.text-data .job {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.profilecard .media-buttons {
+  display: flex;
+  align-items: center;
+  margin: 9px;
+}
+.media-buttons .link {
+  display: flex;
+  text-decoration: none;
+  background-color: #d3d3d3;
+  font-size: 18px;
+  margin: 3px;
+  height: 34px;
+  width: 34px;
+  border-radius: 50%;
+  color: white;
+  justify-content: center;
+  align-items: center;
+}
+.profilecard .buttons {
+  display: flex;
+  align-items: center;
+  margin-top: 1px;
+}
+.buttons .btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 90px;
+  padding: 5px 11px;
+  background-color: #d3d3d3;
+  border: none;
+  border-radius: 15px;
+}
